@@ -4,9 +4,9 @@
 // ---------------------------------------------------------------------------
 
 export const CONTACT = {
-  phoneLabel: '+91 99259 92507',
-  phoneHref: 'tel:+919925992507',
-  whatsappHref: 'https://wa.me/919925992507',
+  phoneLabel: '+91 9090 10 9292',
+  phoneHref: 'tel:+919090109292',
+  whatsappHref: 'https://wa.me/919090109292',
   facebookHref: 'https://www.facebook.com/share/1DqTN1sgtN/?mibextid=wwXIfr',
   instagramHref: 'https://www.instagram.com/krishnacabs_official?igsh=MTdleTNoeTh1Z2E0aQ==',
   email: 'Krishnacabsofficial@gmail.com',
