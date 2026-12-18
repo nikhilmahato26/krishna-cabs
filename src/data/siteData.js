@@ -30,7 +30,7 @@ export const FEATURES = [
   { icon: 'driver', title: 'Verified Drivers', subtitle: 'Experienced &\nCourteous' },
   { icon: 'car', title: 'Clean Cars', subtitle: 'Well Maintained\nVehicles' },
   { icon: 'timer', title: 'On Time', subtitle: 'Pickup & Drop' },
-  { icon: 'tag', title: 'No Hidden Charges', subtitle: '100% Transparent\nBilling' },
+  { icon: 'award', title: '7+ Years Experience', subtitle: 'In Travel Service' },
 ]
 
 export const ONE_WAY_FARES = [

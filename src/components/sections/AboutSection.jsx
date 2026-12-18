@@ -11,7 +11,7 @@ const AboutSection = () => {
     'Experienced, polite, and verified drivers who know Gujarat routes thoroughly.',
     'Clean, sanitized, and well-maintained fleet ranging from Sedan to SUVs.',
     '24/7 client support and on-time pickup and drop guarantees.',
-    '100% transparent pricing with no hidden fees or charges.',
+    '7+ years of experience delivering reliable travel service across Gujarat.',
   ]
 
   return (

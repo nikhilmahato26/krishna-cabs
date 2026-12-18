@@ -1,4 +1,4 @@
-import { Clock, ShieldCheck, UserRound, Car, Timer, BadgePercent } from 'lucide-react'
+import { Clock, ShieldCheck, UserRound, Car, Timer, Award } from 'lucide-react'
 import Reveal from '../ui/Reveal'
 import { FEATURES } from '../../data/siteData'
 
@@ -9,7 +9,7 @@ const ICONS = {
   driver: UserRound,
   car: Car,
   timer: Timer,
-  tag: BadgePercent,
+  award: Award,
 }
 
 const FeatureItem = ({ icon, title, subtitle }) => {
